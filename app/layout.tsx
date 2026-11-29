@@ -41,6 +41,9 @@ const rajdhani = Rajdhani({
 
 export const metadata: Metadata = {
   metadataBase: new URL(canonicalSite),
+  verification: {
+    google: 'u1Xeyn40XQcWAFfKzrDJfBBdn0IEwCAQLzvx5zQrlOQ',
+  },
   title: {
     default: SITE_TITLE,
     template: '%s | LOGITSHOP',
