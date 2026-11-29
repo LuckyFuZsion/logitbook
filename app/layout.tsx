@@ -127,6 +127,10 @@ export default async function RootLayout({
       '@type': 'Country',
       name: 'United Kingdom',
     },
+    sameAs: [
+      contact.instagramUrl,
+      'https://find-and-update.company-information.service.gov.uk/company/15252219',
+    ].filter(Boolean),
     email: contact.email,
     ...(contact.phone ? { telephone: contact.phone } : {}),
     address: {

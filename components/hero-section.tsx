@@ -141,9 +141,13 @@ export default function HeroSection({ onTabChange, initialHero }: HeroSectionPro
             loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
           }`}
         >
+          <span className="sr-only">
+            {`${SITE_LOGO_ALT} — IDEST accredited scuba servicing and diving logbooks`}
+          </span>
           <Image
             src={HERO_LOGO_SRC}
-            alt={`${SITE_LOGO_ALT} — IDEST accredited scuba servicing and diving logbooks`}
+            alt={SITE_LOGO_ALT}
+            aria-hidden="true"
             width={HERO_LOGO_WIDTH}
             height={HERO_LOGO_HEIGHT}
             priority
