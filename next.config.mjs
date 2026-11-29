@@ -48,6 +48,21 @@ const nextConfig = {
       },
     ],
   },
+  // Old-site URLs still indexed by Google -> closest relevant page on the new site.
+  async redirects() {
+    return [
+      { source: '/our-story', destination: '/story', permanent: true },
+      { source: '/about', destination: '/story', permanent: true },
+      { source: '/about-us', destination: '/story', permanent: true },
+      { source: '/contact-us', destination: '/#contact', permanent: true },
+      { source: '/contact', destination: '/#contact', permanent: true },
+      {
+        source: '/log-it-diving-logbook',
+        destination: '/shop/logit-book-prestigious',
+        permanent: true,
+      },
+    ]
+  },
   async headers() {
     return [
       {

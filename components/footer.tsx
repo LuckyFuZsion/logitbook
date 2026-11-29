@@ -149,7 +149,7 @@ export default function Footer({ onTabChange, initialContact, initialHours }: Fo
           </div>
 
           {/* Contact */}
-          <address className="not-italic">
+          <address id="contact" className="not-italic scroll-mt-24">
             <h3 className="text-sm font-black tracking-[0.2em] uppercase text-[var(--brand-red)] mb-4" style={{ fontFamily: 'var(--font-orbitron)' }}>Contact</h3>
             <ul className="flex flex-col gap-3">
               <li className="flex items-start gap-2 text-sm text-white/65">
